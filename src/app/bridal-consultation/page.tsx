@@ -20,6 +20,7 @@ import { BridalConsultationForm } from "@/types";
 import { BRAND } from "@/lib/constants";
 import { getWhatsAppConsultationUrl } from "@/lib/utils";
 import { LuxuryDropdown } from "@/components/ui/LuxuryDropdown";
+import { LuxuryDatePicker } from "@/components/ui/LuxuryDatePicker";
 
 export default function BridalConsultationPage() {
   const [formData, setFormData] = useState<BridalConsultationForm>({
@@ -166,16 +167,14 @@ export default function BridalConsultationPage() {
 
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs uppercase tracking-wider text-[#4E483E] dark:text-[#D4CFCA] mb-1.5 font-medium">
-                      Wedding / Occasion Date
-                    </label>
-                    <input
-                      type="date"
+                    <LuxuryDatePicker
+                      label="Wedding / Occasion Date"
+                      placeholder="Select Wedding / Occasion Date"
                       value={formData.weddingDate}
-                      onChange={(e) =>
-                        setFormData({ ...formData, weddingDate: e.target.value })
+                      onChange={(val) =>
+                        setFormData({ ...formData, weddingDate: val })
                       }
-                      className="w-full bg-[#FAF7F2] dark:bg-[#121110] border border-[#C5A059]/30 text-xs sm:text-sm text-[#1C1A17] dark:text-[#FAF8F5] px-4 py-3 rounded-xl focus:outline-none focus:border-[#DFBA73]"
+                      minDate={new Date()}
                     />
                   </div>
 
