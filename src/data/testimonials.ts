@@ -1,0 +1,88 @@
+import { Testimonial } from "@/types";
+
+export const TESTIMONIALS: Testimonial[] = [
+  {
+    id: "review-1",
+    clientName: "Dr. Meera Chandrasekar",
+    location: "London, United Kingdom",
+    occasion: "Grand Wedding Reception",
+    weddingLocation: "The Dorchester, Mayfair London",
+    outfitWorn: "Bespoke Champagne Gold Tissue & Zardozi Saree with Custom Corset Blouse",
+    rating: 5,
+    review:
+      "Living in the UK, I was nervous about getting my dream reception saree customized remotely. Divya & Sangeetha conducted multiple WhatsApp video sessions, guided my measurements with incredible precision, and delivered the package to London in just 7 days. The embroidery and fit left every single guest spellbound!",
+    image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop",
+    date: "October 2024",
+    verifiedBride: true,
+  },
+  {
+    id: "review-2",
+    clientName: "Shruthi Ramakrishnan",
+    location: "San Francisco, California, USA",
+    occasion: "South Indian Muhurtham & Sangeet",
+    weddingLocation: "Napa Valley Vineyard Wedding",
+    outfitWorn: "The Gulabi Chandni Organza & Heavy Aari Bridal Blouse",
+    rating: 5,
+    review:
+      "Signature by Bharathi created magic for my Napa Valley Indian wedding. The sheer organza was featherweight yet held the most regal structure in all the photographs. The custom blouse with personalized wedding hashtags embroidered into the latkans was the highlight of my bridal trousseau.",
+    image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400&auto=format&fit=crop",
+    date: "December 2024",
+    verifiedBride: true,
+  },
+  {
+    id: "review-3",
+    clientName: "Pooja Venkatesh",
+    location: "Singapore",
+    occasion: "Cocktail Evening & Sangeet",
+    weddingLocation: "Marina Bay Sands Ballroom",
+    outfitWorn: "Celestial Azure Georgette Saree with Crystal Scatter",
+    rating: 5,
+    review:
+      "I ordered 4 bridesmaid sarees and my cocktail drape from Signature by Bharathi. Their attention to detail, fabric lightness, and responsiveness on WhatsApp made this the smoothest shopping experience of my wedding planning. Their packaging alone feels like unboxing haute couture.",
+    image: "https://images.unsplash.com/photo-1517841905240-472988babdf9?q=80&w=400&auto=format&fit=crop",
+    date: "January 2025",
+    verifiedBride: true,
+  },
+  {
+    id: "review-4",
+    clientName: "Ananya Swaminathan",
+    location: "Boat Club Road, Chennai",
+    occasion: "Bespoke Bridal Muhurtham",
+    weddingLocation: "Mayor Ramanathan Chettiar Hall, Chennai",
+    outfitWorn: "Custom Heirloom Crimson & Gold Tissue Kanchipuram Blend Saree",
+    rating: 5,
+    review:
+      "Visiting their Chennai studio was an ethereal experience. Sangeetha and Divya spent two hours understanding my vision, showed me swatches under daylight and warm reception lighting, and hand-embroidered my saree to sheer perfection. They are true artisans of modern Indian couture.",
+    image: "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=400&auto=format&fit=crop",
+    date: "November 2024",
+    verifiedBride: true,
+  },
+  {
+    id: "review-5",
+    clientName: "Lavanya Nair",
+    location: "Dubai, UAE",
+    occasion: "Sister's Grand Reception",
+    weddingLocation: "Atlantis The Royal, Palm Dubai",
+    outfitWorn: "Royal Emerald Tissue Saree with Scalloped Cutwork Border",
+    rating: 5,
+    review:
+      "I have worn pieces from top designers across Mumbai and Delhi, but nothing matched the compliments I received wearing Signature by Bharathi in Dubai. The cutwork edge and the way the metallic tissue draped was divine. Shipping via DHL took just 3 days to Dubai!",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=400&auto=format&fit=crop",
+    date: "February 2025",
+    verifiedBride: true,
+  },
+  {
+    id: "review-6",
+    clientName: "Deepika Sundaram",
+    location: "Toronto, Ontario, Canada",
+    occasion: "Civil & Traditional Wedding",
+    weddingLocation: "Casa Loma, Toronto",
+    outfitWorn: "Blush Pink Organza with Silver Pitta & Pearl Detailing",
+    rating: 5,
+    review:
+      "The craftsmanship is beyond world-class. You can feel the hundreds of hours poured into the aari embroidery. Even in the crisp Canadian autumn weather, the drape looked sensational in every single photo. Thank you team Bharathi for making me feel like royalty!",
+    image: "https://images.unsplash.com/photo-1519699047748-de8e457a634e?q=80&w=400&auto=format&fit=crop",
+    date: "March 2025",
+    verifiedBride: true,
+  },
+];
